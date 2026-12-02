@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>일일 투자 인사이트 — 2026-12-02 (마감) | 코스피 5,348.86(+1.22%) 5연속 상승·외인 9,568억 순매수, SOX +4.71% vs 미 10년물 5.05%·한 근원CPI 2.9% - Invest Insight</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Pretendard', 'sans-serif'],
+                        mono: ['"Cascadia Mono"', 'Pretendard', 'monospace'],
+                    },
+                    colors: {
+                        gray: {
+                            900: '#0f1115',
+                            800: '#161b22',
+                            700: '#21262d',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script>
+        // 초기 테마 설정 (기본값 Light)
+        if (localStorage.theme === 'dark') {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+        
+        function toggleTheme() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.theme = 'light';
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.theme = 'dark';
+            }
+            updateThemeIcon();
+        }
+        
+        function updateThemeIcon() {
+            const isDark = document.documentElement.classList.contains('dark');
+            const sunIcon = document.getElementById('sun-icon');
+            const moonIcon = document.getElementById('moon-icon');
+            if (sunIcon && moonIcon) {
+                sunIcon.style.display = isDark ? 'block' : 'none';
+                moonIcon.style.display = isDark ? 'none' : 'block';
+            }
+        }
+        
+        document.addEventListener('DOMContentLoaded', updateThemeIcon);
+    </script>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        html, body {
+            overflow-x: hidden;
+        }
+        body {
+            font-family: 'Pretendard', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            word-break: keep-all;
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        .dark .glass-header {
+            background: rgba(15, 17, 21, 0.7);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #0ea5e9, #6366f1, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shine 4s linear infinite;
+        }
+        .dark .gradient-text {
+            background: linear-gradient(to right, #38bdf8, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+        }
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        .light-card-hover:hover {
+            box-shadow: 0 20px 25px -5px rgba(14, 165, 233, 0.1), 0 10px 10px -5px rgba(14, 165, 233, 0.04);
+            border-color: #7dd3fc;
+        }
+        .dark .dark-card-hover:hover {
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.1);
+            border-color: #38bdf8;
+        }
+        .glow-bg {
+            position: absolute;
+            width: 100%;
+            max-width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(14, 165, 233, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+            top: -300px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: -1;
+            pointer-events: none;
+            transition: all 0.5s ease;
+        }
+        .dark .glow-bg {
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.1) 0%, rgba(15, 17, 21, 0) 70%);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Terminal window styles */
+        .terminal-window {
+            border-radius: 0.75rem;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(0,0,0,0.1);
+        }
+        .dark .terminal-window {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+            border: 1px solid #21262d;
+        }
+        .terminal-header {
+            padding: 0.75rem 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #e2e8f0;
+            border-bottom: 1px solid #cbd5e1;
+        }
+        .dark .terminal-header {
+            background: #0f1115;
+            border-bottom: 1px solid #21262d;
+        }
+        .terminal-dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot-red { background: #ff5f56; }
+        .dot-yellow { background: #ffbd2e; }
+        .dot-green { background: #27c93f; }
+        pre, code, .code-block { font-family: "Cascadia Mono", "Pretendard", monospace; }
+        
+        .faq-item {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-[#0f1115] text-slate-900 dark:text-e2e8f0 min-h-screen flex flex-col selection:bg-sky-200 selection:text-sky-900 dark:selection:bg-sky-500/30 dark:selection:text-sky-200">
+
+    <div class="glow-bg"></div>
+
+    <!-- Header Section -->
+    <header class="glass-header sticky top-0 z-50 py-4 px-6 sm:px-12 lg:px-24">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 via-indigo-500 to-purple-600 flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    </div>
+                    <h1 class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+                        Daily Close <span class="gradient-text">Insight</span>
+                    </h1>
+                </a>
+            </div>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-7 text-sm font-semibold text-slate-600 dark:text-slate-300">
+                    <li><a href="#summary" class="hover:text-sky-500 transition-colors">1. 한눈에 보기</a></li>
+                    <li><a href="#korea-market" class="hover:text-sky-500 transition-colors">2. 한국 시장</a></li>
+                    <li><a href="#us-market" class="hover:text-sky-500 transition-colors">3. 미국 시장</a></li>
+                    <li><a href="#macro-issues" class="hover:text-sky-500 transition-colors">4. 매크로 이슈</a></li>
+                    <li><a href="#investment-strategy" class="hover:text-sky-500 transition-colors">5. 투자 전략</a></li>
+                </ul>
+            </nav>
+            <div class="flex items-center gap-4">
+                <!-- Theme Toggle Button -->
+                <button onclick="toggleTheme()" class="p-2 rounded-full bg-slate-200 dark:bg-gray-800 text-slate-600 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-gray-700 transition-colors" aria-label="Toggle Theme">
+                    <!-- Sun Icon (shows in dark mode) -->
+                    <svg id="sun-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    <!-- Moon Icon (shows in light mode) -->
+                    <svg id="moon-icon" class="w-5 h-5 block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                </button>
+                
+                <a href="https://github.com/royalahn/invest" target="_blank" class="hidden sm:flex px-5 py-2.5 rounded-full bg-slate-900 dark:bg-white/10 hover:bg-slate-800 dark:hover:bg-white/20 text-white font-medium text-sm transition-all border border-transparent dark:border-white/10 flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"></path></svg>
+                    GitHub
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <main class="flex-grow pb-24 px-6 sm:px-12 lg:px-24 pt-10 text-slate-900 dark:text-slate-100">
+        <div class="max-w-7xl mx-auto space-y-16">
+
+            <!-- Hero Section -->
+            <section class="text-center space-y-5 reveal">
+                <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-sky-50 dark:bg-sky-950/60 border border-sky-200 dark:border-sky-800 text-sky-700 dark:text-sky-300 text-xs sm:text-sm font-semibold shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>2026년 12월 2일 (수) 장 마감 심층 투자 인사이트 리포트</span>
+                    <span class="text-slate-400">&bull;</span>
+                    <span>KRX 12/02 공식 종가 &amp; 뉴욕증시 12/01 정규장 공식 종가 기반</span>
+                </div>
+
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
+                    코스피 <span class="gradient-text">5,348.86 (+1.22%)</span> 5연속 상승 안착,<br class="hidden sm:inline" />
+                    반도체 <span class="gradient-text">20만전자·130만닉스</span> 터치 vs 금리·청문회 경계
+                </h2>
+
+                <p class="max-w-4xl mx-auto text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                    2026년 12월 2일(수) 한국 증시는 간밤 뉴욕증시 <strong>필라델피아 반도체지수(SOX 9,883.19, +4.71%)</strong>의 30년래 최강 12월 개장 랠리를 이어받아 장중 <strong>코스피 5,461.10</strong>, <strong>삼성전자 202,500원</strong>, <strong>SK하이닉스 1,332,000원</strong>을 일제히 터치했습니다. 오후 들어 3일 예정된 젠슨 황 엔비디아 CEO의 미 상원 청문회 경계감과 기관(-9,951억 원)·개인(-8,448억 원)의 대규모 차익실현이 겹치며 상승 폭을 일부 반납했으나, <strong>외국인(+9,568억 원, 5거래일 연속)</strong>과 <strong>기타법인(+8,859억 원, 자사주 매입)</strong>이 매물을 흡수하며 <strong>코스피 5,348.86(+1.22%)</strong>으로 5,300선을 견고하게 굳혔습니다. 한편 거시경제에서는 <strong>미 국채 10년물 5.054%(+12.7bp)</strong> 돌파, <strong>WTI $86.41(+4.87%)</strong> 급등에 이어 오늘 발표된 <strong>한국 11월 근원 CPI 2.9%(전월 2.8% 대비 반등)</strong>로 <strong>국고채 3년물(3.739%, +4.6bp)·10년물(3.930%, +7.0bp)</strong>이 동반 급등하며 향후 1주일(CRM 실적·젠슨 황 청문회·NFP·FOMC·CPI) 슈퍼위크의 긴장감을 극대화하고 있습니다.
+                </p>
+
+                <!-- Quick Metadata Strip -->
+                <div class="flex flex-wrap justify-center gap-3 pt-2 text-xs font-mono text-slate-500 dark:text-slate-400">
+                    <span class="px-3 py-1 rounded-lg bg-white dark:bg-gray-800 border border-slate-200 dark:border-gray-700">
+                        <i class="fa-solid fa-building-columns text-emerald-500 mr-1.5"></i>KRX 공식 종가: 2026-12-02 15:30 KST
+                    </span>
+                    <span class="px-3 py-1 rounded-lg bg-white dark:bg-gray-800 border border-slate-200 dark:border-gray-700">
+                        <i class="fa-solid fa-flag-usa text-sky-500 mr-1.5"></i>US 공식 종가: 2026-12-01 16:00 EST
+                    </span>
+                    <span class="px-3 py-1 rounded-lg bg-white dark:bg-gray-800 border border-slate-200 dark:border-gray-700">
+                        <i class="fa-solid fa-won-sign text-amber-500 mr-1.5"></i>USD/KRW 마감: 1,326.2원 (+0.1원) &middot; 국고채 3Y 3.739%
+                    </span>
+                </div>
+            </section>
+
+            <!-- ===================================================================== -->
+            <!-- SECTION 1: 한눈에 보기 -->
+            <!-- ===================================================================== -->
+            <section id="summary" class="reveal space-y-8">
+                <div class="flex items-center gap-3 border-b border-slate-200 dark:border-gray-800 pb-4">
+                    <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center font-bold">
+                        <i class="fa-solid fa-bolt text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">1. 한눈에 보기 (Executive Summary)</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">2026년 12월 2일 KRX 마감 및 12월 1일 뉴욕증시 공식 종가 핵심 3줄 요약 및 통합 지표 현황</p>
+                    </div>
+                </div>
+
+                <!-- 핵심 3줄 요약 카드 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- 요약 1 -->
+                    <div class="p-6 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200/80 dark:border-gray-700/80 shadow-sm feature-card light-card-hover dark:dark-card-hover space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-400 font-bold text-xs tracking-wide">
+                                <i class="fa-solid fa-arrow-trend-up mr-1"></i>핵심 요약 1 &bull; 한국 증시
+                            </span>
+                            <span class="text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400">KOSPI +1.22%</span>
+                        </div>
+                        <h4 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                            코스피 5,348.86(+1.22%) 5연속 상승·외인 9,568억 순매수 vs 코스닥 732.20(+0.07%)
+                        </h4>
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            장 초반 반도체 투톱이 <strong>삼성전자 202,500원</strong>·<strong>SK하이닉스 1,332,000원</strong>을 터치하며 코스피를 <strong>5,461.10</strong>까지 끌어올렸습니다. 오후 들어 젠슨 황 상원 청문회 경계감으로 기관(-9,951억 원)·개인(-8,448억 원) 차익 매물이 출회되었으나, <strong>외국인(+9,568억 원)</strong>과 <strong>기타법인(+8,859억 원)</strong>이 도합 1.84조 원을 받아내며 삼성전자(195,500원, +1.19%)·SK하이닉스(1,291,000원, +2.46%)·삼성전기(+5.74%) 중심의 5거래일 연속 랠리를 완성했습니다.
+                        </p>
+                    </div>
+
+                    <!-- 요약 2 -->
+                    <div class="p-6 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200/80 dark:border-gray-700/80 shadow-sm feature-card light-card-hover dark:dark-card-hover space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-sky-50 dark:bg-sky-950/70 text-sky-700 dark:text-sky-400 font-bold text-xs tracking-wide">
+                                <i class="fa-solid fa-microchip mr-1"></i>핵심 요약 2 &bull; 미국 증시
+                            </span>
+                            <span class="text-xs font-mono font-bold text-sky-600 dark:text-sky-400">SOX +4.71%</span>
+                        </div>
+                        <h4 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                            SOX 9,883.19(+4.71%) 대폭등·나스닥 24,800.05(+1.31%), AI 하드웨어 vs 소프트웨어 분화
+                        </h4>
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            12월 1일 뉴욕증시는 국채금리 5% 돌파와 유가 급등 악재에도 <strong>S&amp;P 500 7,404.20(+0.81%)</strong>·<strong>나스닥 24,800.05(+1.31%)</strong>가 3연속 상승하고 <strong>VIX는 19.26(-12.30%)</strong>으로 급락했습니다. GTC DC(스페이스X '카이버 갤럭시' 우주 AI 협력) 모멘텀에 <strong>엔비디아($156.67, +2.70%)</strong>·<strong>브로드컴($341.86, +5.41%)</strong>·<strong>테슬라($424.46, +2.59%)</strong>가 급등한 반면, <strong>마이크로소프트($475.46, -2.41%)</strong>·<strong>애플($351.19, -0.79%)</strong>은 역행했고 마벨(MRVL)은 호실적에도 인수 희석 우려로 시간외 약 -5% 밀렸습니다.
+                        </p>
+                    </div>
+
+                    <!-- 요약 3 -->
+                    <div class="p-6 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200/80 dark:border-gray-700/80 shadow-sm feature-card light-card-hover dark:dark-card-hover space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-rose-50 dark:bg-rose-950/70 text-rose-700 dark:text-rose-400 font-bold text-xs tracking-wide">
+                                <i class="fa-solid fa-triangle-exclamation mr-1"></i>핵심 요약 3 &bull; 매크로 경고등
+                            </span>
+                            <span class="text-xs font-mono font-bold text-rose-600 dark:text-rose-400">KR 10Y 3.930%</span>
+                        </div>
+                        <h4 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                            한·미 채권금리 동반 급등·WTI $86.41(+4.87%), 환율만 1,326.2원 견조 방어
+                        </h4>
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            <strong>미 10년물 국채금리 5.054%(+12.7bp)</strong> 급등과 호르무즈 해협 기뢰 피격발 <strong>WTI $86.41(+4.87%)·브렌트 $94.79(+4.81%)</strong> 폭등에 이어, 오늘 발표된 <strong>한국 11월 근원 CPI가 2.9%</strong>로 전월(2.8%) 대비 재확대되며 <strong>국고채 3년물 3.739%(+4.6bp)·10년물 3.930%(+7.0bp)</strong>가 치솟았습니다. 다만 강달러(DXY 104.74) 속에서도 외국인 주식 순매수와 연간 수출 1조 달러 흑자 유입 덕분에 <strong>원/달러 환율은 1,326.2원(+0.1원)</strong>으로 철벽 방어에 성공했습니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 통합 지수 및 매크로 공식 종가 테이블 -->
+                <div class="rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm overflow-hidden">
+                    <div class="px-6 py-4 bg-slate-50 dark:bg-gray-900/60 border-b border-slate-200 dark:border-gray-700 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                        <h4 class="font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                            <i class="fa-solid fa-table-list text-sky-500"></i>
+                            주요 한·미 증시 및 매크로 지표 공식 마감 현황
+                        </h4>
+                        <span class="text-xs font-mono text-slate-500 dark:text-slate-400">기준: 한국 2026-12-02 종가 &middot; 미국/원자재 2026-12-01 종가</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-100/70 dark:bg-gray-900/40 text-slate-600 dark:text-slate-400 text-xs uppercase tracking-wider border-b border-slate-200 dark:border-gray-700">
+                                    <th class="py-3.5 px-5 font-semibold">구분</th>
+                                    <th class="py-3.5 px-5 font-semibold">지표 / 지수명</th>
+                                    <th class="py-3.5 px-5 font-semibold text-right">공식 종가</th>
+                                    <th class="py-3.5 px-5 font-semibold text-right">전일 대비</th>
+                                    <th class="py-3.5 px-5 font-semibold text-right">등락률</th>
+                                    <th class="py-3.5 px-5 font-semibold">핵심 시장 코멘트</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200/80 dark:divide-gray-700/80 font-mono text-xs sm:text-sm">
+                                <!-- 한국 지수 (12/02 확정) -->
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors bg-emerald-50/30 dark:bg-emerald-950/10">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 font-bold text-xs">KR 12/02</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">KOSPI (코스피)</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">5,348.86</td>
+                                    <td class="py-3.5 px-5 text-right text-emerald-600 dark:text-emerald-400">+64.28</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+1.22%</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">5거래일 연속 상승, 장중 5,461.10 돌파 후 청문회 경계 소화</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 font-bold text-xs">KR 12/02</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">KOSDAQ (코스닥)</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">732.20</td>
+                                    <td class="py-3.5 px-5 text-right text-emerald-600 dark:text-emerald-400">+0.48</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+0.07%</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">장중 749선 급등 후 2차전지·바이오 매물에 강보합 마감</td>
+                                </tr>
+                                <!-- 미국 지수 (12/01 확정) -->
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">US 12/01</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">S&amp;P 500</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">7,404.20</td>
+                                    <td class="py-3.5 px-5 text-right text-emerald-600 dark:text-emerald-400">+59.47</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+0.81%</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">3거래일 연속 상승, 국채금리 5% 돌파 악재 정면 돌파</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">US 12/01</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">NASDAQ Composite</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">24,800.05</td>
+                                    <td class="py-3.5 px-5 text-right text-emerald-600 dark:text-emerald-400">+320.84</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+1.31%</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">AI 하드웨어·반도체 폭등 견인, 24,800선 안착</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">US 12/01</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">Dow Jones / Russell 2000</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">50,935.33 / 2,766.06</td>
+                                    <td class="py-3.5 px-5 text-right text-emerald-600 dark:text-emerald-400">+111.60 / +14.80</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+0.22% / +0.54%</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">다우 50,900선·러셀 2,760선 견조 안착, VIX 19.26(-12.30%)</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors bg-purple-50/40 dark:bg-purple-950/20">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-purple-100 dark:bg-purple-900/50 text-purple-700 dark:text-purple-300 font-bold text-xs">반도체</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">PHLX 반도체 (SOX)</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">9,883.19</td>
+                                    <td class="py-3.5 px-5 text-right text-emerald-600 dark:text-emerald-400">+444.48</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+4.71%</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">약 30년래 최강 12월 출발, AMD·마이크론·브로드컴 급등</td>
+                                </tr>
+                                <!-- 매크로 지표 -->
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-900/50 text-amber-700 dark:text-amber-300 font-bold text-xs">외환 12/02</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">USD / KRW (주간 종가)</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">1,326.2원</td>
+                                    <td class="py-3.5 px-5 text-right text-rose-600 dark:text-rose-400">+0.1원</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-slate-600 dark:text-slate-300">+0.01%</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">DXY 104.74 강달러에도 외인 9,568억 순매수로 보합 방어</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors bg-rose-50/40 dark:bg-rose-950/20">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300 font-bold text-xs">금리 12/02</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">한국 국고채 3년물 / 10년물</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">3.739% / 3.930%</td>
+                                    <td class="py-3.5 px-5 text-right text-rose-600 dark:text-rose-400">+4.6bp / +7.0bp</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-rose-600 dark:text-rose-400">급등 마감</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">미 10년물 5% 돌파 + 11월 한국 근원 CPI 2.9% 반등 반영</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors bg-rose-50/40 dark:bg-rose-950/20">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300 font-bold text-xs">금리 12/01</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">미국 국채 10년물 (US 10Y)</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">5.054%</td>
+                                    <td class="py-3.5 px-5 text-right text-rose-600 dark:text-rose-400">+12.7bp</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-rose-600 dark:text-rose-400">5% 돌파</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">ISM 55.4·JOLTs 호조 및 FOMC 25bp 인상(4.00~4.25%) 경계</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors bg-rose-50/40 dark:bg-rose-950/20">
+                                    <td class="py-3.5 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-orange-100 dark:bg-orange-900/50 text-orange-700 dark:text-orange-300 font-bold text-xs">원자재 12/01</span></td>
+                                    <td class="py-3.5 px-5 font-sans font-bold text-slate-900 dark:text-white">WTI / 브렌트유</td>
+                                    <td class="py-3.5 px-5 text-right font-bold">$86.41 / $94.79</td>
+                                    <td class="py-3.5 px-5 text-right text-rose-600 dark:text-rose-400">+$4.01 / +$4.35</td>
+                                    <td class="py-3.5 px-5 text-right font-bold text-rose-600 dark:text-rose-400">+4.87% / +4.81%</td>
+                                    <td class="py-3.5 px-5 font-sans text-slate-600 dark:text-slate-300">호르무즈 해협 기뢰 피격 주장·미 CENTCOM 이란 선박 차단</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 데이터 기준 안내 박스 -->
+                <div class="p-4 sm:p-5 rounded-xl bg-sky-50/70 dark:bg-sky-950/30 border border-sky-200/80 dark:border-sky-800/70 flex items-start gap-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                    <i class="fa-solid fa-circle-info text-sky-500 mt-0.5 text-base flex-shrink-0"></i>
+                    <div>
+                        <strong class="text-slate-900 dark:text-white">데이터 기준 안내 (2026년 12월 2일 KRX 장 마감 후 작성):</strong>
+                        한국 주식·수급·환율·국고채 금리 및 11월 소비자물가(CPI)는 <strong>2026년 12월 2일(수) 15:30 KST 공식 확정 종가 및 발표치</strong>를 기준으로 작성되었습니다. 미국 증시·국채금리·국제유가는 12월 2일 정규장이 아직 개장 전이므로 직전 정규장 공식 확정 종가인 <strong>2026년 12월 1일(화) 16:00 EST 마감 수치</strong>를 엄격히 준수했습니다.
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================================================================== -->
+            <!-- SECTION 2: 한국 시장 심층 분석 -->
+            <!-- ===================================================================== -->
+            <section id="korea-market" class="reveal space-y-8">
+                <div class="flex items-center gap-3 border-b border-slate-200 dark:border-gray-800 pb-4">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-bold">
+                        <i class="fa-solid fa-chart-line text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">2. 한국 시장 심층 분석 (2026-12-02 KRX Official Close)</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">코스피 5,348.86(+1.22%) 5연속 랠리 해부, 3대 업종 차별화 및 외국인·자사주 1.84조 원 수급 동맹</p>
+                    </div>
+                </div>
+
+                <!-- 4개 심층 문단 그리드 -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- 문단 1: 지수 흐름 세부 분석 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-emerald-600 dark:text-emerald-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <span>지수 흐름 세부 분석 &bull; 장중 5,461 돌파 후 전강후약 속 5연속 상승</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">코스피 5,348.86(+1.22%) 5,300선 안착, 20만전자·130만닉스 장중 터치의 의미</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            12월 2일 유가증권시장에서 <strong>코스피(KOSPI)는 전 거래일 대비 64.28포인트(+1.22%) 오른 5,348.86</strong>으로 거래를 마치며 <strong>5거래일 연속 상승</strong>에 성공했습니다. 개장 직후 지수는 간밤 뉴욕증시 필라델피아 반도체지수(SOX +4.71%) 폭등 훈풍을 즉각 반영하며 3% 넘게 급등, 장중 최고치 <strong>5,461.10</strong>을 돌파했습니다. 이 과정에서 시가총액 투톱인 <strong>삼성전자</strong>는 장중 <strong>202,500원</strong>까지 치솟아 상징적인 '20만전자'를 회복했고, <strong>SK하이닉스</strong> 역시 장중 <strong>1,332,000원</strong>을 찍으며 '130만닉스' 고지를 밟았습니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            그러나 오후장 들어 지수는 장중 고점 대비 약 112포인트가량 상승 폭을 반납하는 전강후약 패턴을 보였습니다. 하락 압력의 직접적 원인은 두 가지로 분석됩니다. 첫째, 직전 5거래일간 코스피가 4,700선에서 5,460선까지 15% 넘게 수직 반등하면서 단기 과열에 따른 기관·개인의 본전 및 차익실현 매물이 5,400선 부근에 집중 대기하고 있었습니다. 둘째, <strong>3일(현지시간) 예정된 젠슨 황 엔비디아 CEO의 미국 상원 청문회</strong>를 앞두고 대중 AI 반도체 수출 규제 불확실성에 대비하려는 리스크 회피 심리가 오후장 매수 강도를 둔화시켰습니다. 그럼에도 종가 기준 5,300선을 넉넉히 웃돌며 마감한 것은 지난 11월 폭락의 상처를 딛고 상승 추세가 견고하게 복원되고 있다는 시장의 강한 확신을 대변합니다.
+                        </p>
+                    </article>
+
+                    <!-- 문단 2: 코스닥 장세 해부 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-sky-600 dark:text-sky-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-code-branch"></i>
+                            <span>코스닥 마감 해부 &bull; 732.20 (+0.07%) 장중 749 터치 후 숨 고르기</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">외국인 +1,826억 방어에도 2차전지·바이오 차익실현에 강보합 전환</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            <strong>코스닥(KOSDAQ) 지수는 전 거래일 대비 0.48포인트(+0.07%) 상승한 732.20</strong>으로 강보합 마감하며 전일의 약세(-0.66%)에서 하루 만에 반등했습니다. 장 초반 코스닥 역시 미국 반도체 급등 소식에 힘입어 <strong>장중 749선</strong>까지 단숨에 치솟으며 750선 돌파를 시도했으나, 오후 들어 미 국채 10년물 5% 돌파와 한국 국고채 3년물 급등(3.739%, +4.6bp)이라는 고금리 압박이 성장주 전반의 투자심리를 짓누르면서 상승분의 대부분을 반납했습니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            코스닥 내부에서는 섹터별 극명한 <strong>'옥석 가리기'</strong>가 전개되었습니다. 시총 최상위권인 <strong>에코프로비엠(-1.93%)</strong>과 <strong>에코프로(-1.89%)</strong>는 기관의 2차전지 비중 축소와 고금리 부담이 겹치며 2% 가까운 조정을 받았고, 대장주 <strong>알테오젠(-0.52%)</strong>과 레인보우로보틱스 등 로봇주 역시 차익 매물에 약세로 돌아섰습니다. 반면 AI 반도체 업황 개선과 직결된 <strong>반도체 소부장(심텍, 주성엔지니어링, HPSP 등)</strong>과 일부 개별 모멘텀 제약주(삼천당제약 등)로 외국인의 <strong>+1,826억 원 순매수</strong>가 집중되며 지수 하단을 방어했습니다. 이는 향후 코스닥 반등 역시 단순 테마가 아닌 실적 가시성이 확보된 AI·반도체 밸류체인 중심으로 재편될 것임을 시사합니다.
+                        </p>
+                    </article>
+
+                    <!-- 문단 3: 주요 강세/약세 3대 업종 심층 분석 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-purple-600 dark:text-purple-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-industry"></i>
+                            <span>주요 3대 업종 심층 분석 &bull; 의료정밀·통신·전기전자 강세 vs 증권·전기가스·운송장비 약세</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">의료·정밀기기(+4.70%)·통신(+2.41%)·전기전자(+1.79%) 3강 구도, 증권(-1.96%)·전기가스(-1.92%) 급락</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            12월 2일 유가증권시장 업종별 흐름은 <strong>AI 하드웨어 확장, 방어적 배당·통신 선호, 고유가·고금리 피해주 회피</strong>라는 세 가지 축으로 선명하게 갈렸습니다. 첫째, <strong>의료·정밀기기(+4.70%)</strong>와 <strong>전기·전자(+1.79%)</strong>가 시장을 이끌었습니다. 전기·전자 업종에서는 <strong>삼성전자(195,500원, +1.19%)</strong>와 <strong>SK하이닉스(1,291,000원, +2.46%)</strong>가 상승 추세를 이어갔을 뿐 아니라, AI 서버용 적층세라믹콘덴서(MLCC)·패키지기판 수요 폭발 기대감이 반영된 <strong>삼성전기(+5.74%)</strong>와 하이닉스 지분 가치가 부각된 <strong>SK스퀘어(+3.85%)</strong>가 두드러진 탄력을 보였습니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            둘째, <strong>통신업(+2.41%)</strong>과 <strong>보험업(+1.35%)</strong>, <strong>삼성물산(+1.94%)</strong>·<strong>삼성바이오로직스(+0.38%)</strong> 등은 연말 배당 시즌과 고금리 변동성 장세 속 방어적 현금흐름 대안으로 매수세가 유입되었습니다. 셋째, 약세 업종에서는 매크로 역풍이 직격탄이 되었습니다. <strong>전기·가스(-1.92%)</strong>는 호르무즈 해협 리스크로 WTI 유가가 $86.41(+4.87%)로 폭등하면서 원가 상승 우려에 직면했고, <strong>증권(-1.96%)</strong>과 <strong>KB금융(-1.20%)</strong>은 국고채 금리 급등(10년물 +7.0bp)에 따른 채권 평가손실 및 전일 급등 피로감으로 하락했습니다. <strong>운송장비·부품(-0.47%)</strong> 역시 <strong>현대차(-2.32%)</strong>의 차익 매물과 <strong>LG에너지솔루션(-0.93%)·삼성SDI(-2.11%)</strong> 등 배터리 약세와 맞물려 부진했습니다.
+                        </p>
+                    </article>
+
+                    <!-- 문단 4: 외국인·기관·개인·기타법인 수급 해부 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-indigo-600 dark:text-indigo-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-money-bill-trend-up"></i>
+                            <span>투자자별 수급 구조 해부 &bull; 외국인 5연속 매수 &amp; 자사주 매입 쌍끌이</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">외국인 +9,568억·기타법인 +8,859억 도합 1.84조 매수 vs 기관(-9,951억)·개인(-8,448억) 1.84조 출회</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            한국거래소 공식 집계 기준 12월 2일 수급 구도는 전일과 놀라울 정도로 유사한 <strong>'외국인+기업 자사주(기타법인) 대 기관+개인'</strong>의 대규모 손바뀜이었습니다. 유가증권시장에서 <strong>외국인은 +9,568억 원(매수 7조 1,538억 원 / 매도 6조 1,969억 원)</strong>을 순매수하며 <strong>5거래일 연속 매수 랠리</strong>를 이어갔고, 코스닥에서도 <strong>+1,826억 원</strong>을 사들이며 양 시장 합산 1조 1,394억 원의 강력한 액티브 자금을 투입했습니다. 여기에 상장사 자사주 매입이 반영되는 <strong>기타법인이 코스피에서 +8,859억 원</strong>을 순매수하며 외국인과 함께 강력한 하방 안전판을 구축했습니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            반면 <strong>기관은 코스피에서 -9,951억 원(코스닥 -1,407억 원)</strong>을 순매도하며 전일(-4,537억 원)보다 매도 강도를 두 배 이상 높였고, <strong>개인 역시 코스피 -8,448억 원(코스닥 -385억 원)</strong>의 차익실현 매물을 쏟아냈습니다. 기관·개인 합산 1조 8,399억 원에 달하는 막대한 매물 폭탄이 쏟아졌음에도 코스피가 +1.22% 상승 마감했다는 사실은 매우 고무적입니다. 단기 차익을 노리는 국내 유동성이 빠져나간 자리를 <strong>글로벌 장기 자금(외국인)과 소각·주주환원 성격의 자사주 매입(기타법인)</strong>이 대체하는 '수급의 질적 고도화'가 진행되고 있어, 매크로 변동성이 출현하더라도 5,200선 부근의 지지력은 상당히 견고할 전망입니다.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- 한국 시장 수급 & 주요 종목 테이블 2단 구성 -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- 투자자별 수급 테이블 -->
+                    <div class="rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm overflow-hidden">
+                        <div class="px-5 py-4 bg-slate-50 dark:bg-gray-900/60 border-b border-slate-200 dark:border-gray-700 flex items-center justify-between">
+                            <h4 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">
+                                <i class="fa-solid fa-scale-balanced text-emerald-500 mr-2"></i>KRX 투자자별 순매수 현황 (12/02 확정 종가)
+                            </h4>
+                            <span class="text-xs font-mono text-slate-500">단위: 억 원</span>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                                <thead>
+                                    <tr class="bg-slate-100/70 dark:bg-gray-900/40 text-slate-600 dark:text-slate-400 border-b border-slate-200 dark:border-gray-700">
+                                        <th class="py-3 px-4 font-semibold">투자 주체</th>
+                                        <th class="py-3 px-4 font-semibold text-right">KOSPI</th>
+                                        <th class="py-3 px-4 font-semibold text-right">KOSDAQ</th>
+                                        <th class="py-3 px-4 font-semibold">수급 특징 및 해석</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-200/80 dark:divide-gray-700/80 font-mono">
+                                    <tr class="bg-emerald-50/30 dark:bg-emerald-950/10">
+                                        <td class="py-3 px-4 font-sans font-bold text-slate-900 dark:text-white">외국인</td>
+                                        <td class="py-3 px-4 text-right font-bold text-emerald-600 dark:text-emerald-400">+9,568</td>
+                                        <td class="py-3 px-4 text-right font-bold text-emerald-600 dark:text-emerald-400">+1,826</td>
+                                        <td class="py-3 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">코스피 5연속 순매수, 양시장 1.14조 유입</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3 px-4 font-sans font-bold text-slate-900 dark:text-white">기관 합계</td>
+                                        <td class="py-3 px-4 text-right font-bold text-rose-600 dark:text-rose-400">-9,951</td>
+                                        <td class="py-3 px-4 text-right font-bold text-rose-600 dark:text-rose-400">-1,407</td>
+                                        <td class="py-3 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">5,400선 터치 후 대규모 단기 차익실현</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3 px-4 font-sans font-bold text-slate-900 dark:text-white">개인</td>
+                                        <td class="py-3 px-4 text-right font-bold text-rose-600 dark:text-rose-400">-8,448</td>
+                                        <td class="py-3 px-4 text-right font-bold text-rose-600 dark:text-rose-400">-385</td>
+                                        <td class="py-3 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">20만전자·130만닉스 부근 본전 매도 출회</td>
+                                    </tr>
+                                    <tr class="bg-sky-50/40 dark:bg-sky-950/20">
+                                        <td class="py-3 px-4 font-sans font-bold text-slate-900 dark:text-white">기타법인</td>
+                                        <td class="py-3 px-4 text-right font-bold text-emerald-600 dark:text-emerald-400">+8,859</td>
+                                        <td class="py-3 px-4 text-right text-slate-500">소폭 매도</td>
+                                        <td class="py-3 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">대기업 자사주 매입 집행, 하단 지지 견인</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- 한국 주요 종목 & 업종 등락 테이블 -->
+                    <div class="rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm overflow-hidden">
+                        <div class="px-5 py-4 bg-slate-50 dark:bg-gray-900/60 border-b border-slate-200 dark:border-gray-700 flex items-center justify-between">
+                            <h4 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">
+                                <i class="fa-solid fa-ranking-star text-sky-500 mr-2"></i>국내 주요 종목 &amp; 업종 마감 (12/02 종가)
+                            </h4>
+                            <span class="text-xs font-mono text-slate-500">KRX 정규장</span>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                                <thead>
+                                    <tr class="bg-slate-100/70 dark:bg-gray-900/40 text-slate-600 dark:text-slate-400 border-b border-slate-200 dark:border-gray-700">
+                                        <th class="py-3 px-4 font-semibold">종목 / 업종</th>
+                                        <th class="py-3 px-4 font-semibold text-right">종가 / 장중 특징</th>
+                                        <th class="py-3 px-4 font-semibold text-right">등락률</th>
+                                        <th class="py-3 px-4 font-semibold">주요 동인</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-200/80 dark:divide-gray-700/80 font-mono">
+                                    <tr>
+                                        <td class="py-2.5 px-4 font-sans font-bold text-slate-900 dark:text-white">삼성전자</td>
+                                        <td class="py-2.5 px-4 text-right">195,500원 <span class="text-[11px] text-slate-400">(장중 202,500)</span></td>
+                                        <td class="py-2.5 px-4 text-right font-bold text-emerald-600 dark:text-emerald-400">+1.19%</td>
+                                        <td class="py-2.5 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">SOX 훈풍·장중 20만전자 터치</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-4 font-sans font-bold text-slate-900 dark:text-white">SK하이닉스</td>
+                                        <td class="py-2.5 px-4 text-right">1,291,000원 <span class="text-[11px] text-slate-400">(장중 1,332,000)</span></td>
+                                        <td class="py-2.5 px-4 text-right font-bold text-emerald-600 dark:text-emerald-400">+2.46%</td>
+                                        <td class="py-2.5 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">장중 130만닉스·HBM 외인 매수</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-4 font-sans font-bold text-slate-900 dark:text-white">삼성전기 / SK스퀘어</td>
+                                        <td class="py-2.5 px-4 text-right">전기전자(+1.79%)</td>
+                                        <td class="py-2.5 px-4 text-right font-bold text-emerald-600 dark:text-emerald-400">+5.74% / +3.85%</td>
+                                        <td class="py-2.5 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">AI MLCC·하이닉스 지분 부각</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-4 font-sans font-bold text-slate-900 dark:text-white">삼성물산 / 삼성바이오</td>
+                                        <td class="py-2.5 px-4 text-right">코스피 시총 상위</td>
+                                        <td class="py-2.5 px-4 text-right font-bold text-emerald-600 dark:text-emerald-400">+1.94% / +0.38%</td>
+                                        <td class="py-2.5 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">대형주 방어 매수 유입</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-4 font-sans font-bold text-slate-900 dark:text-white">현대차 / KB금융</td>
+                                        <td class="py-2.5 px-4 text-right">운송(-0.47%)·증권(-1.96%)</td>
+                                        <td class="py-2.5 px-4 text-right font-bold text-rose-600 dark:text-rose-400">-2.32% / -1.20%</td>
+                                        <td class="py-2.5 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">단기 차익실현·금리 급등 부담</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-4 font-sans font-bold text-slate-900 dark:text-white">LG엔솔 / 삼성SDI</td>
+                                        <td class="py-2.5 px-4 text-right">2차전지 대형주</td>
+                                        <td class="py-2.5 px-4 text-right font-bold text-rose-600 dark:text-rose-400">-0.93% / -2.11%</td>
+                                        <td class="py-2.5 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">기관 2차전지 비중 축소 지속</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-4 font-sans font-bold text-slate-900 dark:text-white">알테오젠 / 에코프로비엠</td>
+                                        <td class="py-2.5 px-4 text-right">코스닥 대표주</td>
+                                        <td class="py-2.5 px-4 text-right font-bold text-rose-600 dark:text-rose-400">-0.52% / -1.93%</td>
+                                        <td class="py-2.5 px-4 font-sans text-xs text-slate-600 dark:text-slate-300">에코프로(-1.89%) 동반 약세</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================================================================== -->
+            <!-- SECTION 3: 미국 시장 심층 분석 -->
+            <!-- ===================================================================== -->
+            <section id="us-market" class="reveal space-y-8">
+                <div class="flex items-center gap-3 border-b border-slate-200 dark:border-gray-800 pb-4">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-bold">
+                        <i class="fa-solid fa-landmark-dome text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">3. 미국 시장 심층 분석 (2026-12-01 NYSE &amp; Nasdaq Close)</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">금리 5% 돌파를 뚫은 SOX(+4.71%) 역사적 반격, M7 5승 2패 분화 및 마벨(MRVL)·세일즈포스(CRM) 실적 전선</p>
+                    </div>
+                </div>
+
+                <!-- 4개 심층 문단 그리드 -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- 문단 1: 매크로 역풍과 증시의 디커플링 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-indigo-600 dark:text-indigo-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>매크로 영향 &amp; 지수 마감 &bull; 3대 지수 3연속 상승 &amp; VIX 20 하회</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">국채금리 5.054%·유가 +4.87% 정면 돌파, S&amp;P 500 7,404.20(+0.81%)·나스닥 24,800.05(+1.31%)</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            12월 1일(현지시간) 뉴욕증시는 전형적인 '고금리=기술주 약세' 공식을 정면으로 깨뜨리며 12월 첫 거래일을 강세로 열었습니다. <strong>S&amp;P 500 지수는 전일 대비 +59.47포인트(+0.81%) 상승한 7,404.20</strong>, <strong>나스닥 종합지수는 +320.84포인트(+1.31%) 급등한 24,800.05</strong>, <strong>다우존스 산업평균지수는 +111.60포인트(+0.22%) 오른 50,935.33</strong>으로 3거래일 연속 상승 마감했습니다. 중소형주 중심의 <strong>러셀 2000 역시 +0.54%(2,766.06)</strong> 올랐으며, 월가의 공포지수로 불리는 <strong>VIX는 하루 만에 -12.30% 급락한 19.26</strong>으로 내려앉아 핵심 심리선인 20 아래로 안착했습니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            이날 미 10년물 국채금리가 +12.7bp 치솟아 5.054%를 돌파하고 WTI 유가가 $86.41(+4.87%)로 폭등했음에도 증시가 강세를 유지한 배경은 <strong>'실물 경제의 확장 지속'과 '반도체 과매도 해소'</strong>의 결합입니다. 11월 <strong>ISM 제조업 PMI가 55.4</strong>(예상치 55.0 상회, 11개월 연속 확장)를 기록한 가운데 신규주문(56.9)과 고용(54.2, 2022년 중반 이후 최고)이 탄탄했고, 인플레이션 선행지표인 <strong>지불가격 지수는 전월 75.2에서 70.2로 5.0포인트 하락</strong>하며 비용 압박 완화를 시사했습니다. 월가는 이를 경기 침체 없는 기업 이익 확장 시그널로 해석하며 연말 산타 랠리 포지션을 선제 구축했습니다.
+                        </p>
+                    </article>
+
+                    <!-- 문단 2: 반도체 SOX +4.71% 및 GTC DC·젠슨 황 변수 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-purple-600 dark:text-purple-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-microchip"></i>
+                            <span>AI 반도체 슈퍼 랠리 &bull; SOX 9,883.19 (+4.71%) &amp; GTC DC</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">30년래 최강 12월 개장, 엔비디아·스페이스X '카이버 갤럭시' 우주 AI 협력 폭발</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            뉴욕증시 상승의 절대 엔진은 <strong>필라델피아 반도체지수(SOX 9,883.19, +4.71%, +444.48pt)</strong>였습니다. 10~11월 두 달 연속 깊은 조정을 거쳤던 반도체 업종에 12월 기관 리밸런싱과 숏커버링 자금이 한꺼번에 쏠리며 약 30년 만에 가장 강력한 12월 첫날 수익률을 작성했습니다. <strong>엔비디아(NVDA, $156.67, +2.70%)</strong>를 필두로 <strong>브로드컴(AVGO, $341.86, +5.41%)</strong>, <strong>마벨 테크놀로지(MRVL, 정규장 $153.67, +6.03%)</strong>, <strong>AMD(+8.4%)</strong>, <strong>마이크론(+6.0%)</strong> 등 AI 연산·네트워킹·메모리 밸류체인 전반이 동반 급등했습니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            랠리의 촉매는 워싱턴에서 개막한 <strong>GTC DC</strong> 신기술 발표였습니다. 엔비디아는 스페이스X와 공동 설계한 궤도 우주 데이터센터 아키텍처 <strong>'카이버 갤럭시(Kyber Galaxy)'</strong>(2027년 발사 예정, 72개 Rubin GPU·Vera CPU를 0.5톤 패키지에 집적)와 오픈 모델 <strong>Nemotron 4</strong>, 폭스콘 휴스턴 공장 제조 모듈형 AI 팩토리(DSX POD)를 전격 공개했습니다. 다만 젠슨 황 CEO가 이번 GTC 기조연설에 직접 서지 못한 채 미 하원 외교위·중국특위 비공개 청문회에 출석해 대중 수출통제 준수 여부를 소명했고, <strong>3일(목) 미 상원 청문회</strong>를 추가로 앞두고 있어 12월 2일 한국 오후장 경계감의 원인으로 작용했습니다.
+                        </p>
+                    </article>
+
+                    <!-- 문단 3: M7 빅테크 개별 종목 심층 분석 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-sky-600 dark:text-sky-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-crown"></i>
+                            <span>Magnificent 7 개별 분석 &bull; AI 인프라·생태계(5↑) vs MSFT·AAPL(2↓)</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">NVDA(+2.70%)·TSLA(+2.59%)·META(+2.29%) 랠리 vs MSFT(-2.41%) CAPEX·로테이션 직격탄</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            매그니피센트 7(M7) 내부에서는 <strong>AI 물리 인프라·모멘텀 보유 기업</strong>과 <strong>하이퍼스케일러 설비투자 부담·방어주 차익실현 종목</strong> 간 뚜렷한 수익률 차별화가 나타났습니다. <strong>엔비디아($156.67, +2.70%)</strong>가 GTC DC 호재로 선두를 달린 데 이어, <strong>테슬라(TSLA, $424.46, +2.59%)</strong>는 400달러 안착 이후 스페이스X·AI 생태계 시너지와 자율주행·로보틱스 모멘텀을 동력으로 420달러 선을 돌파했습니다. <strong>메타(META, $647.97, +2.29%)</strong>는 광고 타깃팅 AI 효율화와 낙폭 과대 반발 매수에 힘입어 강세를 보였고, <strong>알파벳(GOOGL, $299.98, +1.63%)</strong>은 자체 TPU와 클라우드 수직 통합 경쟁력을 바탕으로 주가 300달러 돌파를 목전에 두었으며, <strong>아마존(AMZN, $262.48, +1.45%)</strong>도 130억 달러 규모 전환사채 발행 이슈를 가볍게 소화하며 상승 마감했습니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            반면 <strong>마이크로소프트(MSFT)는 $475.46(-2.41%)</strong>로 M7 중 유일하게 2%대 약세를 기록했습니다. 막대한 AI 데이터센터 설비투자(CAPEX) 지출 대비 엔터프라이즈 소프트웨어 단의 단기 투자회수(ROI) 속도에 대한 월가의 눈높이가 까다로워진 가운데, 기관 자금이 클라우드 소프트웨어 비중을 줄여 과매도 폭이 깊었던 AI 반도체 하드웨어(SOX)로 빠르게 이동한 결과입니다. <strong>애플(AAPL, $351.19, -0.79%)</strong> 역시 11월 급락장에서 공격적 CAPEX 경쟁과 무관한 '안전 피난처'로 아웃퍼폼했던 반작용으로 위험선호(Risk-On) 복귀 국면에서 소폭 차익 매물을 소화했습니다.
+                        </p>
+                    </article>
+
+                    <!-- 문단 4: 주요 실적 이벤트 (MRVL·CRM·CRWD) -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-amber-600 dark:text-amber-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-file-invoice-dollar"></i>
+                            <span>실적 이벤트 해부 &bull; 마벨(MRVL) 호실적 vs 희석 우려 &amp; 세일즈포스(CRM) 대기</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">마벨(MRVL) 데이터센터 +75% 폭증에도 시간외 -5%, 오늘 밤 세일즈포스(CRM) AI 소프트웨어 검증대</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            12월 1일 장 마감 후 발표된 <strong>마벨 테크놀로지(MRVL)</strong>의 회계연도 3분기 실적은 AI 인프라 수요의 폭발력을 재확인함과 동시에 M&amp;A 희석 리스크에 대한 시장의 민감도를 그대로 노출했습니다. 마벨은 매출 <strong>$31.6억(+52% YoY, 사상 최대)</strong>과 조정 EPS <strong>$1.11(예상 $1.09 상회)</strong>을 기록했고, 특히 핵심인 <strong>데이터센터 매출이 전년 대비 +75% 폭증한 $26.5억(전체 매출의 84%)</strong>에 달했습니다. 4분기 가이던스 역시 매출 $39억·EPS $1.47로 강력한 성장 궤적을 제시했으나, 정규장 +6.03%($153.67) 급등 이후 <strong>시간외 거래에서 약 -5% 하락</strong>했습니다. 대형 광통신 업체 <strong>루멘텀(Lumentum) 전액 주식교환 인수</strong>를 위한 Form S-4 제출에 따른 주주 지분 희석과 단기 통합 리스크를 월가가 경계했기 때문입니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            이제 월가의 시선은 <strong>12월 2일(수) 미국 장 마감 후 발표되는 세일즈포스(CRM, 12/01 종가 $194.96, +0.72%)</strong>의 FY27 3분기 실적으로 향합니다. 컨센서스는 매출 <strong>$114.6억~$114.7억(+11~12% YoY)</strong>, Non-GAAP EPS <strong>$3.44</strong> 수준이며, 핵심 관전 포인트는 AI 에이전트 플랫폼 <strong>'에이전트포스(Agentforce)'</strong>의 유료 채택 가속도와 현재잔여이행의무(cRPO) 성장률입니다. 한편 일부 캘린더에 12/01 발표로 표기됐던 <strong>크라우드스트라이크(CRWD)</strong>는 지스케일러(Zscaler) 대형 인수 발표와 함께 11월 23일 이미 실적을 조기 발표하고 12/01 콘퍼런스콜을 취소한 상태여서, 오늘 밤 세일즈포스 성적표가 AI 소프트웨어 섹터 전체의 반등 여부를 가를 결정적 시금석이 될 전망입니다.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- M7 및 주요 AI·반도체 종목 공식 종가 테이블 -->
+                <div class="rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm overflow-hidden">
+                    <div class="px-6 py-4 bg-slate-50 dark:bg-gray-900/60 border-b border-slate-200 dark:border-gray-700 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                        <h4 class="font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                            <i class="fa-solid fa-microchip text-indigo-500"></i>
+                            미국 M7 빅테크 및 핵심 AI·반도체·소프트웨어 공식 마감 현황 (2026-12-01 EST 종가)
+                        </h4>
+                        <span class="text-xs font-mono text-slate-500 dark:text-slate-400">출처: Yahoo Finance &middot; CNBC &middot; Slickcharts</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                            <thead>
+                                <tr class="bg-slate-100/70 dark:bg-gray-900/40 text-slate-600 dark:text-slate-400 uppercase tracking-wider border-b border-slate-200 dark:border-gray-700">
+                                    <th class="py-3.5 px-5 font-semibold">구분</th>
+                                    <th class="py-3.5 px-5 font-semibold">종목명 (티커)</th>
+                                    <th class="py-3.5 px-5 font-semibold text-right">공식 종가 (USD)</th>
+                                    <th class="py-3.5 px-5 font-semibold text-right">등락률</th>
+                                    <th class="py-3.5 px-5 font-semibold">세부 등락 배경 및 핵심 이슈</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200/80 dark:divide-gray-700/80 font-mono">
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">M7</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">NVIDIA (NVDA)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$156.67</td>
+                                    <td class="py-3 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+2.70%</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">GTC DC 스페이스X '카이버 갤럭시'·Nemotron 4 공개, 하원 소명</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">M7</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">Tesla (TSLA)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$424.46</td>
+                                    <td class="py-3 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+2.59%</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">$400선 안착 후 자율주행·로보틱스·우주 AI 시너지 랠리</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">M7</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">Meta Platforms (META)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$647.97</td>
+                                    <td class="py-3 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+2.29%</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">11월 조정 이후 강한 안도 매수세·AI 광고 수익화 모멘텀</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">M7</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">Alphabet (GOOGL)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$299.98</td>
+                                    <td class="py-3 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+1.63%</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">자체 TPU·클라우드 수직 통합 재평가, $300 돌파 목전</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">M7</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">Amazon (AMZN)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$262.48</td>
+                                    <td class="py-3 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+1.45%</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">$130억 전환사채 발행 이슈 소화 및 소비·클라우드 강세</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">M7</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">Apple (AAPL)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$351.19</td>
+                                    <td class="py-3 px-5 text-right font-bold text-rose-600 dark:text-rose-400">-0.79%</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">직전 방어주 아웃퍼폼에 따른 위험선호 복귀 차익 매물</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors bg-rose-50/30 dark:bg-rose-950/10">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-xs">M7</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">Microsoft (MSFT)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$475.46</td>
+                                    <td class="py-3 px-5 text-right font-bold text-rose-600 dark:text-rose-400">-2.41%</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">AI CAPEX 회수 우려 및 반도체 하드웨어로의 자금 로테이션</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors bg-purple-50/30 dark:bg-purple-950/10">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-purple-100 dark:bg-purple-900/50 text-purple-700 dark:text-purple-300 font-bold text-xs">반도체</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">Broadcom (AVGO)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$341.86</td>
+                                    <td class="py-3 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+5.41%</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">맞춤형 ASIC·AI 네트워킹 수요 폭발, SOX(+4.71%) 선도</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-900/50 text-amber-700 dark:text-amber-300 font-bold text-xs">실적</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">Marvell Tech (MRVL)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$153.67</td>
+                                    <td class="py-3 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+6.03% <span class="text-[11px] text-rose-500">(AH ~-5%)</span></td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">3Q 데이터센터 +75% 호실적 vs Lumentum 인수 희석 우려</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 transition-colors">
+                                    <td class="py-3 px-5 font-sans"><span class="px-2 py-0.5 rounded bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 font-bold text-xs">대기</span></td>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">Salesforce (CRM)</td>
+                                    <td class="py-3 px-5 text-right font-bold">$194.96</td>
+                                    <td class="py-3 px-5 text-right font-bold text-emerald-600 dark:text-emerald-400">+0.72%</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">12/02 장후 FY27 3Q 실적 발표(예상 매출 $114.6억·EPS $3.44)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================================================================== -->
+            <!-- SECTION 4: 매크로 & 글로벌 이슈 -->
+            <!-- ===================================================================== -->
+            <section id="macro-issues" class="reveal space-y-8">
+                <div class="flex items-center gap-3 border-b border-slate-200 dark:border-gray-800 pb-4">
+                    <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center font-bold">
+                        <i class="fa-solid fa-globe text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">4. 매크로 &amp; 글로벌 이슈 (Rates, FX &amp; Commodities)</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">한·미 채권금리 동반 쇼크와 11월 한국 근원 CPI 2.9% 경고, 1,326.2원 환율의 역설, 호르무즈 고유가 파장</p>
+                    </div>
+                </div>
+
+                <!-- 4개 심층 문단 그리드 -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- 문단 1: 미국 금리 & FOMC 긴축 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-rose-600 dark:text-rose-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-percent"></i>
+                            <span>미국 금리 &amp; 연준 정책 &bull; US 10Y 5.054% &amp; FOMC 25bp 인상 94~97%</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">미 10년물 5% 재돌파(+12.7bp), 12월 FOMC 기준금리 4.00~4.25% 인상 기정사실화</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            글로벌 자산시장의 가장 큰 잠재 뇌관은 단연 <strong>미국 채권금리의 5% 선 재돌파</strong>입니다. 12월 1일(현지시간) 뉴욕 채권시장에서 <strong>미 국채 10년물 금리는 전 거래일 대비 +12.7bp 급등한 5.054%</strong>에 마감했고, 연준 정책금리에 민감한 <strong>2년물 금리 역시 4.74%~4.85%대</strong>의 높은 수준을 유지했습니다. 11월 ISM 제조업 PMI(55.4)와 10월 JOLTs 구인 건수(773.9만 건)가 미국 경제의 과열에 가까운 견조함을 증명한 데다, 유가 급등까지 겹치며 인플레이션 재점화 우려를 자극한 결과입니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            이에 따라 <strong>CME FedWatch</strong> 기준 오는 12월 8~9일 FOMC 정례회의에서 연준이 기준금리를 현행 <strong>3.75%~4.00%에서 4.00%~4.25%로 25bp 추가 인상할 확률은 94%~97%</strong>에 달하며, 일각에서는 50bp 빅스텝 인상(5%~6%) 가능성마저 거론되고 있습니다(동결 확률 0%). 현재는 연준 위원들의 공식 발언이 금지된 블랙아웃 기간에 진입해 있어, 시장은 이번 주 발표될 11월 비농업 고용(NFP) 지표 결과에 따라 10년물 금리가 5.15%~5.20%까지 추가 슈팅할 위험을 경계하며 밸류에이션 멀티플 확장에 신중함을 보이고 있습니다.
+                        </p>
+                    </article>
+
+                    <!-- 문단 2: 한국 금리 & 오늘 발표된 11월 한국 CPI -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-orange-600 dark:text-orange-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-landmark"></i>
+                            <span>한국 금리 &amp; 11월 CPI 발표 &bull; 헤드라인 2.7% vs 근원 2.9% 역전</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">한국 국고채 3년물 3.739%(+4.6bp)·10년물 3.930%(+7.0bp) 급등, 끈적한 근원물가 경고</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            12월 2일 서울 채권시장은 간밤 미 국채금리 급등과 오늘 오전 통계청(국가데이터처)이 발표한 <strong>'2026년 11월 소비자물가동향'</strong>의 세부 내용을 소화하며 일제히 약세(금리 급등) 마감했습니다. 최종호가수익률 기준 <strong>국고채 3년물 금리는 전일 대비 +4.6bp 오른 연 3.739%</strong>, <strong>10년물 금리는 +7.0bp 뛴 연 3.930%</strong>로 4% 턱밑까지 바짝 다가섰습니다. 11월 헤드라인 소비자물가 상승률은 전년 동월 대비 <strong>2.7%(전월 대비 -0.3%)</strong>로 8월(3.1%)·9월(2.9%)·10월(2.8%)에 이어 3개월 연속 둔화(4월 2.6% 이후 최저)하며 표면적으로는 안도감을 주었습니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            그러나 채권시장이 주목한 핵심 지표는 <strong>식료품·에너지를 제외한 근원물가(Core CPI)</strong>였습니다. 작황 호조로 농산물(-8.3%)·채소류(-13.4%) 가격이 급락하며 헤드라인을 끌어내린 것과 대조적으로, <strong>근원물가는 전년 동월 대비 2.9% 상승</strong>해 전월(2.8%) 대비 오히려 상승 폭을 키우며 헤드라인을 상회했습니다. 개인서비스(+3.5%), 외식(+3.0%), 가공식품(+3.2%), 그리고 8개월 연속 두 자릿수 상승한 석유류(+11.1%)의 끈적한 기저 압력이 확인됨에 따라, 지난 11월 26일 <strong>기준금리를 연 3.25%(+25bp, 연내 세 번째 인상)</strong>로 끌어올린 한국은행의 매파적 긴축 기조가 2027년 상반기까지 장기화될 것이라는 관측에 힘이 실렸습니다.
+                        </p>
+                    </article>
+
+                    <!-- 문단 3: 원/달러 환율 1,326.2원 방어의 비밀 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-amber-600 dark:text-amber-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-money-bill-transfer"></i>
+                            <span>외환 시장 &bull; USD/KRW 1,326.2원 (+0.1원) vs DXY 104.74</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">20개월래 최고 강달러(DXY 104.74) 뚫은 원화의 저력, 수출 1조 달러·외인 수급이 만든 방패</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            12월 2일 서울 외환시장에서 <strong>원/달러 환율 주간 거래 종가는 전 거래일(1,326.1원) 대비 단 0.1원 오른 1,326.2원</strong>에 마감했습니다. 글로벌 외환시장에서 <strong>달러 인덱스(DXY)가 104.60~104.74</strong>까지 치솟아 2025년 3월 이후 약 20개월 만에 최고치를 경신했고, 한미 기준금리 역전 폭 확대(미 12월 인상 시 4.25% vs 한 3.25%, -100bp) 우려가 팽배했음을 감안하면 놀라운 수준의 하향 안정세입니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            원화가 글로벌 강달러 바람을 완벽히 차단할 수 있었던 핵심 원동력은 <strong>실물 경상수지 흑자와 주식시장 자금 유입의 이중 달러 공급</strong>입니다. 대한민국 역사상 최초로 연간 수출 1조 달러(1~11월 누적 1조 518억 달러, 11월 무역흑자 486.1억 달러)를 달성하며 국내 수출기업들의 네고(달러 매도) 물량이 구조적으로 풍부해진 가운데, 외국인이 최근 이틀 동안에만 한국 증시에서 약 2.2조 원 이상(12/01 +1.08조, 12/02 +1.14조)을 순매수하며 강력한 원화 수요를 창출했습니다. 환율이 1,320원대 중반에 안정적으로 묶여 있는 한, 외국인 입장에서 환차손 부담이 최소화되어 한국 대형주 매수 기조가 유지되는 선순환이 작동하고 있습니다.
+                        </p>
+                    </article>
+
+                    <!-- 문단 4: 원자재(국제유가·금)와 증시 파급력 -->
+                    <article class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm space-y-3">
+                        <div class="flex items-center gap-2 text-emerald-600 dark:text-emerald-400 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-fire-flame-curved"></i>
+                            <span>원자재 &amp; 지정학 &bull; WTI $86.41(+4.87%)·브렌트 $94.79(+4.81%)·금 $3,600대</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">호르무즈 기뢰 피격발 유가 폭등이 인플레 뇌관 자극, 금 가격은 5% 금리에 숨 고르기</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            원자재 시장에서는 중동 지정학적 긴장이 다시 에너지 가격을 강타했습니다. 12월 1일 마감 기준 <strong>서부텍사스산원유(WTI)는 전일 대비 +4.87%(+$4.01) 급등한 배럴당 $86.41</strong>, <strong>브렌트유는 +4.81%(+$4.35) 뛴 배럴당 $94.79</strong>에 거래를 마쳤습니다. 호르무즈 해협 인근에서 유조선이 해군 기뢰에 피격됐다는 주장과 함께 미 중부사령부(CENTCOM)의 이란 기뢰부설함 차단 작전, 그리고 미 재무부의 이란 해운·해상보험망 대상 추가 제재 발표가 맞물리며 글로벌 원유 수송 차질 우려가 재점화되었습니다.
+                        </p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            반면 대표적인 무이자 안전자산인 <strong>국제 금 가격은 트로이온스당 $3,600~$3,617</strong> 구간에서 하방 압력을 받았습니다. 지정학적 리스크가 금의 하단을 지지하고 있음에도, 실질금리 상승을 동반한 미 10년물 국채금리 5% 돌파와 DXY 104.74 강달러가 금 보유의 기회비용을 높였기 때문입니다. 증시 관점에서 브렌트유가 심리적 저항선인 <strong>배럴당 $95~$100</strong>을 재돌파할 경우 12월 이후 한·미 소비자물가(특히 석유류)의 재반등과 중앙은행의 긴축 연장을 촉발해, 유틸리티(오늘 한국 전기·가스 -1.92%)·항공·소비재 마진을 압박하는 최대 하방 리스크로 작용할 수 있어 면밀한 추적이 필수적입니다.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- 글로벌 매크로 대시보드 테이블 -->
+                <div class="rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm overflow-hidden">
+                    <div class="px-6 py-4 bg-slate-50 dark:bg-gray-900/60 border-b border-slate-200 dark:border-gray-700 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                        <h4 class="font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                            <i class="fa-solid fa-sliders text-rose-500"></i>
+                            한·미 금리 · 물가 · 외환 · 원자재 핵심 매크로 스냅샷
+                        </h4>
+                        <span class="text-xs font-mono text-slate-500 dark:text-slate-400">한국은행 &middot; 통계청 &middot; CME FedWatch &middot; TradingEconomics</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                            <thead>
+                                <tr class="bg-slate-100/70 dark:bg-gray-900/40 text-slate-600 dark:text-slate-400 uppercase tracking-wider border-b border-slate-200 dark:border-gray-700">
+                                    <th class="py-3.5 px-5 font-semibold">영역</th>
+                                    <th class="py-3.5 px-5 font-semibold">세부 지표</th>
+                                    <th class="py-3.5 px-5 font-semibold text-right">최신 확정치</th>
+                                    <th class="py-3.5 px-5 font-semibold text-right">변동 / 전망</th>
+                                    <th class="py-3.5 px-5 font-semibold">증시 파급 경로</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200/80 dark:divide-gray-700/80 font-mono">
+                                <tr>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">정책금리</td>
+                                    <td class="py-3 px-5 font-sans">미국 연준 / 한국은행 기준금리</td>
+                                    <td class="py-3 px-5 text-right font-bold">3.75~4.00% / 3.25%</td>
+                                    <td class="py-3 px-5 text-right text-rose-600 dark:text-rose-400">12/09 미 +25bp 유력</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">한미 금리차 확대(-100bp) 경계, 고밸류 성장주 할인율 부담</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">채권금리</td>
+                                    <td class="py-3 px-5 font-sans">미 국채 10Y / 한 국고채 3Y·10Y</td>
+                                    <td class="py-3 px-5 text-right font-bold">5.054% / 3.739%·3.930%</td>
+                                    <td class="py-3 px-5 text-right text-rose-600 dark:text-rose-400">+12.7bp / +4.6bp·+7.0bp</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">증권·2차전지 압박 vs 현금흐름 풍부한 대형 반도체·보험 선방</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">한국 물가</td>
+                                    <td class="py-3 px-5 font-sans">11월 헤드라인 CPI / 근원 CPI</td>
+                                    <td class="py-3 px-5 text-right font-bold">+2.7% / +2.9% (YoY)</td>
+                                    <td class="py-3 px-5 text-right text-amber-600 dark:text-amber-400">헤드라인↓ / 근원 +0.1%p↑</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">서비스·석유류(+11.1%) 끈적함에 한은 긴축 장기화 확인</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">미국 경기</td>
+                                    <td class="py-3 px-5 font-sans">11월 ISM 제조업 PMI / 10월 JOLTs</td>
+                                    <td class="py-3 px-5 text-right font-bold">55.4 / 773.9만 건</td>
+                                    <td class="py-3 px-5 text-right text-emerald-600 dark:text-emerald-400">11개월 확장 / 지불가격 70.2↓</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">실물 경기 탄탄함 증명 → 기업 실적(EPS) 상향 지지</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">외환</td>
+                                    <td class="py-3 px-5 font-sans">USD/KRW (12/02) / 달러 인덱스(DXY)</td>
+                                    <td class="py-3 px-5 text-right font-bold">1,326.2원 / 104.74</td>
+                                    <td class="py-3 px-5 text-right text-emerald-600 dark:text-emerald-400">+0.1원 보합 / 20개월래 최고</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">외국인 주식 자금 유입·수출 흑자가 원화 강세 방패 역할</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-5 font-sans font-bold text-slate-900 dark:text-white">원자재</td>
+                                    <td class="py-3 px-5 font-sans">WTI / 브렌트유 / 국제 금</td>
+                                    <td class="py-3 px-5 text-right font-bold">$86.41 / $94.79 / $3,600대</td>
+                                    <td class="py-3 px-5 text-right text-rose-600 dark:text-rose-400">+4.87% / +4.81% / 약세</td>
+                                    <td class="py-3 px-5 font-sans text-slate-600 dark:text-slate-300">호르무즈 긴장 장기화 시 인플레 재자극 및 유틸리티 원가 압박</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================================================================== -->
+            <!-- SECTION 5: 투자 시사점 & 전략 -->
+            <!-- ===================================================================== -->
+            <section id="investment-strategy" class="reveal space-y-8">
+                <div class="flex items-center gap-3 border-b border-slate-200 dark:border-gray-800 pb-4">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center font-bold">
+                        <i class="fa-solid fa-chess-knight text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">5. 투자 시사점 &amp; 전략 (Next 1-Week Action Plan)</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">12/02 밤~12/10 초대형 슈퍼위크(CRM 실적·젠슨 황 청문회·NFP·FOMC·CPI) 리스크·기회 분석 및 3단계 바벨 전략</p>
+                    </div>
+                </div>
+
+                <!-- 향후 1주일 핵심 이벤트 타임라인 테이블 -->
+                <div class="rounded-2xl bg-white dark:bg-gray-800/80 border border-slate-200 dark:border-gray-700 shadow-sm overflow-hidden">
+                    <div class="px-6 py-4 bg-slate-50 dark:bg-gray-900/60 border-b border-slate-200 dark:border-gray-700 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                        <h4 class="font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                            <i class="fa-solid fa-calendar-week text-amber-500"></i>
+                            향후 1주일(12/02 밤 ~ 12/10) 핵심 마켓 무버 캘린더
+                        </h4>
+                        <span class="text-xs font-mono text-slate-500 dark:text-slate-400">변동성 경계 구간 &middot; 이벤트 드리븐 대응 필수</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                            <thead>
+                                <tr class="bg-slate-100/70 dark:bg-gray-900/40 text-slate-600 dark:text-slate-400 uppercase tracking-wider border-b border-slate-200 dark:border-gray-700">
+                                    <th class="py-3.5 px-5 font-semibold">일정 (현지 기준)</th>
+                                    <th class="py-3.5 px-5 font-semibold">핵심 이벤트</th>
+                                    <th class="py-3.5 px-5 font-semibold">컨센서스 / 관전 포인트</th>
+                                    <th class="py-3.5 px-5 font-semibold text-center">시장 영향도</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200/80 dark:divide-gray-700/80">
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30">
+                                    <td class="py-3 px-5 font-mono font-bold text-slate-900 dark:text-white">12/02 (수) 밤</td>
+                                    <td class="py-3 px-5 font-bold">미 11월 ADP 민간고용 &amp; 세일즈포스(CRM) 실적</td>
+                                    <td class="py-3 px-5 text-slate-600 dark:text-slate-300">ADP 예상 +75K~80K / CRM 매출 $114.6억·Agentforce 수익화 검증</td>
+                                    <td class="py-3 px-5 text-center"><span class="px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-700 dark:text-amber-300 font-bold text-xs">높음</span></td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 bg-purple-50/30 dark:bg-purple-950/10">
+                                    <td class="py-3 px-5 font-mono font-bold text-slate-900 dark:text-white">12/03 (목)</td>
+                                    <td class="py-3 px-5 font-bold">젠슨 황 엔비디아 CEO 미 상원 청문회 &amp; ISM 서비스업 PMI</td>
+                                    <td class="py-3 px-5 text-slate-600 dark:text-slate-300">대중 AI 칩 수출통제·규제 발언 수위 / 미 서비스업 확장·물가 확인</td>
+                                    <td class="py-3 px-5 text-center"><span class="px-2.5 py-0.5 rounded-full bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300 font-bold text-xs">매우 높음</span></td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 bg-rose-50/30 dark:bg-rose-950/10">
+                                    <td class="py-3 px-5 font-mono font-bold text-slate-900 dark:text-white">12/04 (금)</td>
+                                    <td class="py-3 px-5 font-bold">미국 11월 비농업 고용보고서(NFP) &amp; 미시간대 소비심리</td>
+                                    <td class="py-3 px-5 text-slate-600 dark:text-slate-300">NFP 컨센서스 약 +90K·실업률 4.1% / 과열 시 미 10년물 5.15% 돌파 위험</td>
+                                    <td class="py-3 px-5 text-center"><span class="px-2.5 py-0.5 rounded-full bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300 font-bold text-xs">최상</span></td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30 bg-rose-50/30 dark:bg-rose-950/10">
+                                    <td class="py-3 px-5 font-mono font-bold text-slate-900 dark:text-white">12/08~09 (화~수)</td>
+                                    <td class="py-3 px-5 font-bold">12월 FOMC 금리 결정 &amp; 2027년 점도표(SEP)</td>
+                                    <td class="py-3 px-5 text-slate-600 dark:text-slate-300">25bp 인상(4.00~4.25%) 94~97% 반영 → 핵심은 2027년 추가 인상 시사 여부</td>
+                                    <td class="py-3 px-5 text-center"><span class="px-2.5 py-0.5 rounded-full bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300 font-bold text-xs">최상</span></td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 dark:hover:bg-gray-700/30">
+                                    <td class="py-3 px-5 font-mono font-bold text-slate-900 dark:text-white">12/10 (목)</td>
+                                    <td class="py-3 px-5 font-bold">미국 11월 소비자물가지수(CPI) 발표</td>
+                                    <td class="py-3 px-5 text-slate-600 dark:text-slate-300">FOMC 직후 발표되는 인플레 검증 이벤트, 고유가 전이 속도 주목</td>
+                                    <td class="py-3 px-5 text-center"><span class="px-2.5 py-0.5 rounded-full bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300 font-bold text-xs">최상</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 리스크 요인 vs 기회 요인 2단 심층 카드 -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- 주목해야 할 리스크 요인 -->
+                    <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-rose-200/80 dark:border-rose-900/60 shadow-sm space-y-4">
+                        <div class="flex items-center gap-2 text-rose-600 dark:text-rose-400 font-bold text-sm uppercase tracking-wider">
+                            <i class="fa-solid fa-shield-virus"></i>
+                            <span>향후 1주일 핵심 하방 리스크 (Key Risks)</span>
+                        </div>
+                        <ul class="space-y-3.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-rose-100 dark:bg-rose-900/60 text-rose-600 dark:text-rose-400 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">1</span>
+                                <div>
+                                    <strong class="text-slate-900 dark:text-white">금리 5% 안착 및 12월 FOMC '매파적 점도표' 쇼크:</strong> 12월 4일 미국 11월 NFP가 컨센서스(+90K)를 대폭 상회하거나 임금 상승률이 재가속할 경우, 미 10년물 국채금리가 <strong>5.15%~5.20%</strong>로 추가 슈팅하고 FOMC 2027년 점도표가 상향 조정되며 단기 급등한 한·미 증시의 밸류에이션 조정 빌미가 될 수 있습니다.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-rose-100 dark:bg-rose-900/60 text-rose-600 dark:text-rose-400 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">2</span>
+                                <div>
+                                    <strong class="text-slate-900 dark:text-white">젠슨 황 미 상원 청문회(12/03) &amp; 대중 규제 헤드라인:</strong> 오늘 오후장 코스피가 5,461에서 5,348로 밀린 데서 확인되듯, 3일 미 상원 청문회에서 추가적인 AI 칩 수출 통제나 회계·공급망 압박 발언이 돌출될 경우 엔비디아와 국내 반도체 투톱의 장중 변동성이 확대될 위험이 상존합니다.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-rose-100 dark:bg-rose-900/60 text-rose-600 dark:text-rose-400 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">3</span>
+                                <div>
+                                    <strong class="text-slate-900 dark:text-white">호르무즈 해협 확전 및 브렌트유 $95~$100 돌파:</strong> 유조선 기뢰 피격 이후 군사적 긴장이 원유 선적 차질로 현실화되면, 이미 2.9%로 반등한 한국 근원 CPI와 미국 11월 CPI 기대 인플레이션을 자극해 연말 산타 랠리의 상단을 제약하는 최대 복병이 됩니다.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 주목해야 할 기회 요인 -->
+                    <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-gray-800/80 border border-emerald-200/80 dark:border-emerald-900/60 shadow-sm space-y-4">
+                        <div class="flex items-center gap-2 text-emerald-600 dark:text-emerald-400 font-bold text-sm uppercase tracking-wider">
+                            <i class="fa-solid fa-gem"></i>
+                            <span>향후 1주일 핵심 상승 기회 (Key Opportunities)</span>
+                        </div>
+                        <ul class="space-y-3.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">1</span>
+                                <div>
+                                    <strong class="text-slate-900 dark:text-white">외국인 5연속 순매수 &amp; 자사주 매입의 '수급 바닥' 완성:</strong> 코스피에서 외국인(+9,568억)과 기타법인(+8,859억)이 기관·개인의 1.84조 매물을 완벽히 소화했습니다. 11월 반도체 수출 +264.9%와 연간 수출 1조 달러라는 압도적 펀더멘털이 뒷받침되므로, 이벤트 경계감으로 인한 <strong>코스피 5,200~5,300선 눌림목은 우량 AI 반도체·MLCC(삼성전기)·소부장 분할 매수의 절호의 기회</strong>입니다.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">2</span>
+                                <div>
+                                    <strong class="text-slate-900 dark:text-white">FOMC 25bp 인상 선반영 완료(94~97%) → '불확실성 해소(Relief Rally)':</strong> 이미 채권·선물 시장이 12월 25bp 인상을 사실상 100% 반영한 상태입니다. 4일 NFP가 컨센서스(+90K) 부근의 골디락스 수치를 기록하거나, 9일 파월 의장이 "이번 인상 후 데이터에 따라 속도 조절"이라는 중립적 신호만 제시해도 <strong>미 10년물 금리 5% 하회와 함께 강력한 연말 랠리</strong>가 재점화될 가능성이 높습니다.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">3</span>
+                                <div>
+                                    <strong class="text-slate-900 dark:text-white">세일즈포스(CRM) 호실적 시 AI 소프트웨어 키맞추기:</strong> 반도체 하드웨어(SOX +4.71%)가 먼저 치고 나간 가운데, 오늘 밤 세일즈포스가 Agentforce 기반의 실적 가속을 입증하면 단기 소외됐던 마이크로소프트(MSFT) 등 AI 소프트웨어·클라우드 진영으로의 순환매 기회가 열립니다.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 실전 3단계 바벨 포트폴리오 전략 카드 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Pillar 1 -->
+                    <div class="p-6 rounded-2xl bg-gradient-to-br from-sky-50 to-indigo-50/50 dark:from-sky-950/40 dark:to-indigo-950/30 border border-sky-200/80 dark:border-sky-800/60 shadow-sm feature-card light-card-hover dark:dark-card-hover space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-sky-500 text-white font-bold text-xs">CORE 50%</span>
+                            <i class="fa-solid fa-microchip text-sky-500 text-lg"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">실적 검증 AI 하드웨어·반도체 핵심 보유</h4>
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            장중 급등 시 추격 매수를 자제하고, 3일 젠슨 황 상원 청문회 및 4일 NFP 전후 흔들림을 활용해 <strong>SK하이닉스·삼성전자·삼성전기·코스닥 AI 반도체 소부장</strong> 및 미국 <strong>엔비디아·브로드컴·알파벳</strong> 중심의 핵심 포지션을 유지·분할 매집하십시오.
+                        </p>
+                    </div>
+
+                    <!-- Pillar 2 -->
+                    <div class="p-6 rounded-2xl bg-gradient-to-br from-emerald-50 to-teal-50/50 dark:from-emerald-950/40 dark:to-teal-950/30 border border-emerald-200/80 dark:border-emerald-800/60 shadow-sm feature-card light-card-hover dark:dark-card-hover space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-500 text-white font-bold text-xs">SHIELD 30%</span>
+                            <i class="fa-solid fa-umbrella text-emerald-500 text-lg"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">고금리·연말 배당 방어주 &amp; 에너지 헤지</h4>
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            한·미 채권금리 급등(국고채 10Y 3.93%, 미 10Y 5.05%)과 호르무즈 유가 급등에 대비해 <strong>통신(+2.41%)·보험(+1.35%) 등 고배당 현금흐름 방어주</strong>와 <strong>에너지·방산</strong> 비중을 30% 유지해 금리·지정학 쇼크를 완충하고, 2차전지·유틸리티 등 금리·원가 취약 섹터는 보수적으로 접근하십시오.
+                        </p>
+                    </div>
+
+                    <!-- Pillar 3 -->
+                    <div class="p-6 rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50/50 dark:from-amber-950/40 dark:to-orange-950/30 border border-amber-200/80 dark:border-amber-800/60 shadow-sm feature-card light-card-hover dark:dark-card-hover space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-amber-500 text-white font-bold text-xs">CASH 20%</span>
+                            <i class="fa-solid fa-vault text-amber-500 text-lg"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white">NFP·FOMC 관문 돌파용 현금·단기채 대기</h4>
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            향후 6거래일 내 <strong>NFP(12/04)→FOMC(12/09)→CPI(12/10)</strong>가 연속 도래합니다. 레버리지(신용)를 완전히 배제하고 <strong>20%의 현금·초단기 MMF</strong>를 확보해 두었다가, FOMC 직후 금리 피크아웃이 확인되는 시점에 연말 산타 랠리 주도주로 기민하게 투입하는 단계적 대응이 최적입니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 면책 조항 -->
+                <div class="p-5 rounded-xl bg-slate-100/80 dark:bg-gray-800/50 border border-slate-200 dark:border-gray-700/80 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                    <i class="fa-solid fa-scale-unbalanced mr-1.5 text-slate-400"></i>
+                    <strong>면책 공고 (Disclaimer):</strong> 본 리포트는 한국거래소(KRX), 네이버 금융, 연합뉴스, 통계청, 한국은행, CNBC, Yahoo Finance 등 공신력 있는 기관의 공식 마감 데이터를 기반으로 투자 참고용으로 작성되었습니다. 특정 종목의 매수·매도를 권유하는 것이 아니며, 모든 투자의 최종 판단과 책임은 투자자 본인에게 있습니다.
+                </div>
+            </section>
+
+        </div>
+    </main>
+    
+    <!-- Footer Section -->
+    <footer class="border-t border-slate-200 dark:border-gray-800 py-10 mt-auto bg-white dark:bg-gray-900/50">
+        <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-24 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2 text-slate-600 dark:text-slate-400 text-sm font-medium">
+                <i class="fa-solid fa-bolt text-xl"></i>
+                <span>&copy; 2026 Invest Insight. Open source project.</span>
+            </div>
+            <div class="text-slate-400 dark:text-slate-500 text-xs">
+                Generated by AI Coding Assistant
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Scroll reveal animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        // Trigger once on load
+        setTimeout(reveal, 100);
+    </script>
+</body>
+</html>
